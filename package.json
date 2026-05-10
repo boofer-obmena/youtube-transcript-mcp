@@ -1,0 +1,36 @@
+{
+  "name": "youtube-transcript-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for fetching YouTube video transcripts — uses a working InnerTube ANDROID client (v20.10.38) that actually works in 2026",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "youtube-transcript-mcp": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "youtube",
+    "transcript",
+    "subtitles",
+    "claude",
+    "claude-code",
+    "claude-desktop",
+    "model-context-protocol",
+    "youtube-transcript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/boofer-obmena/youtube-transcript-mcp.git"
+  },
+  "author": "Vladimir Mikhailov",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.0",
+    "youtube-transcript": "^1.3.1"
+  }
+}
